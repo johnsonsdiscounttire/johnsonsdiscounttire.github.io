@@ -3,16 +3,16 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Johnson's Discount Tire in Conway, South Carolina. New and used tires, wheels, balancing, and alignments for cars, trucks, SUVs, and off-road vehicles.">
-<title>Johnson's Discount Tire | Conway, SC</title>
+<meta name="description" content="New and used tires, wheels, balancing and alignments in Conway, SC for cars, trucks, SUVs and off-road vehicles. Open Monday to Friday, 8 to 6. Call 843-365-0555.">
+<title>New &amp; Used Tires in Conway, SC | Johnson's Discount Tire</title>
 <link rel="canonical" href="https://johnsondiscounttire.com/">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Johnson's Discount Tire">
-<meta property="og:title" content="Johnson's Discount Tire | Conway, SC">
-<meta property="og:description" content="Johnson's Discount Tire in Conway, South Carolina. New and used tires, wheels, balancing, and alignments for cars, trucks, SUVs, and off-road vehicles.">
+<meta property="og:title" content="New &amp; Used Tires in Conway, SC | Johnson's Discount Tire">
+<meta property="og:description" content="New and used tires, wheels, balancing and alignments in Conway, SC for cars, trucks, SUVs and off-road vehicles. Open Monday to Friday, 8 to 6. Call 843-365-0555.">
 <meta property="og:url" content="https://johnsondiscounttire.com/">
 <meta property="og:image" content="https://johnsondiscounttire.com/social-share.jpg">
 <meta property="og:image:width" content="1200">
@@ -50,15 +50,31 @@
       "closes": "18:00"
     }
   ],
+  "logo": "https://johnsondiscounttire.com/img/logo.webp",
+  "hasMap": "https://www.google.com/maps/search/?api=1&query=3145+Hwy+701+N+Conway+SC",
+  "areaServed": {"@type": "City", "name": "Conway", "containedInPlace": {"@type": "State", "name": "South Carolina"}},
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Tire services",
+    "itemListElement": [
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "New tires"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Used tires"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Truck, SUV and off-road tires"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Wheels and balancing"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Wheel alignments"}}
+    ]
+  },
   "sameAs": [
     "https://www.facebook.com/JohnsonDiscountTires/",
     "https://www.yelp.com/biz/johnsons-discount-tire-conway"
   ]
 }
 </script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&display=swap">
+<link rel="preload" as="image" href="/img/wheel-and-tire.webp" fetchpriority="high">
 <style>
-@import url("https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&display=swap");
-
 :root{
   --red:rgb(237,28,36);
   --red-light:rgb(255,60,66);
@@ -84,15 +100,15 @@ h1 span,h2 span{color:var(--red)}
 
 /* PHOTOS */
 .photo{background-color:rgb(225,231,236);background-position:center;background-repeat:no-repeat;background-size:cover}
-.photo-front{background-image:url("IMG_7948.jpeg")}
-.photo-angle{background-image:url("IMG_7949.jpeg")}
-.photo-inventory{background-image:url("IMG_7950.jpeg")}
-.photo-offroad{background-image:url("IMG_7951.jpeg")}
+.photo-front{background-image:url("/img/shop-front.webp")}
+.photo-angle{background-image:url("/img/shop-side.webp")}
+.photo-inventory{background-image:url("/img/tire-inventory.webp")}
+.photo-offroad{background-image:url("/img/off-road-tires.webp")}
 
 /* HEADER */
 .header{position:fixed;top:0;right:0;left:0;z-index:100;display:flex;align-items:center;justify-content:space-between;height:76px;padding:0 22px;border-bottom:1px solid var(--line);background:rgba(255,255,255,.97);box-shadow:0 5px 20px rgba(24,40,54,.08);backdrop-filter:blur(14px)}
 .logo{display:flex;align-items:center;padding:0;border:0;background:transparent}
-.logo-image{display:block;height:58px;aspect-ratio:2.72/1;max-width:55vw;background:url("E11DDA1B-1848-46F4-8D4C-2EB3F21570D3.png") left center/contain no-repeat}
+.logo-image{display:block;height:58px;aspect-ratio:2.72/1;max-width:55vw;background:url("/img/logo.webp") left center/contain no-repeat}
 .navigation{display:flex;align-items:center;gap:25px}
 .navigation-button{padding:8px 0;border:0;background:transparent;color:var(--dark);font-size:13px;font-weight:800;letter-spacing:1px;text-transform:uppercase}
 .navigation-button:hover{color:var(--red)}
@@ -113,7 +129,7 @@ h1 span,h2 span{color:var(--red)}
 
 /* HERO */
 .hero{position:relative;display:flex;align-items:center;min-height:100vh;padding:125px 6vw 80px;overflow:hidden;background:var(--background)}
-.hero-feature{position:absolute;top:0;right:0;bottom:0;z-index:0;width:68%;background:url("598383144_1458523666281387_9128436192127948379_n.jpg") center 35%/cover no-repeat;opacity:.96;-webkit-mask-image:linear-gradient(to left,black 38%,rgba(0,0,0,.75) 63%,transparent 100%);mask-image:linear-gradient(to left,black 38%,rgba(0,0,0,.75) 63%,transparent 100%);animation:hero-zoom 20s ease-in-out infinite alternate}
+.hero-feature{position:absolute;top:0;right:0;bottom:0;z-index:0;width:68%;background:url("/img/wheel-and-tire.webp") center 35%/cover no-repeat;opacity:.96;-webkit-mask-image:linear-gradient(to left,black 38%,rgba(0,0,0,.75) 63%,transparent 100%);mask-image:linear-gradient(to left,black 38%,rgba(0,0,0,.75) 63%,transparent 100%);animation:hero-zoom 20s ease-in-out infinite alternate}
 .hero::after{position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(255,255,255,.99) 0%,rgba(255,255,255,.94) 34%,rgba(255,255,255,.6) 58%,rgba(255,255,255,.08) 88%,transparent 100%),linear-gradient(0deg,var(--background) 0%,transparent 26%);content:"";pointer-events:none}
 @keyframes hero-zoom{from{transform:scale(1)}to{transform:scale(1.06)}}
 .hero-content{position:relative;z-index:2;max-width:720px}
@@ -437,13 +453,13 @@ footer .button-row{justify-content:center;margin-bottom:22px}
     <p class="eyebrow">Come see us</p>
     <h2>A local shop<br><span>you can trust.</span></h2>
     <div class="gallery">
-      <button class="gallery-photo large photo photo-front" type="button" data-photo="IMG_7948.jpeg" aria-label="View shop photograph">
+      <button class="gallery-photo large photo photo-front" type="button" data-photo="/img/shop-front.webp" aria-label="View shop photograph">
         <span class="gallery-zoom">Tap to enlarge</span><span class="gallery-label">OUR SHOP</span>
       </button>
-      <button class="gallery-photo photo photo-inventory" type="button" data-photo="IMG_7950.jpeg" aria-label="View inventory photograph">
+      <button class="gallery-photo photo photo-inventory" type="button" data-photo="/img/tire-inventory.webp" aria-label="View inventory photograph">
         <span class="gallery-zoom">Tap to enlarge</span><span class="gallery-label">INVENTORY</span>
       </button>
-      <button class="gallery-photo photo photo-offroad" type="button" data-photo="IMG_7951.jpeg" aria-label="View off-road tire photograph">
+      <button class="gallery-photo photo photo-offroad" type="button" data-photo="/img/off-road-tires.webp" aria-label="View off-road tire photograph">
         <span class="gallery-zoom">Tap to enlarge</span><span class="gallery-label">OFF-ROAD TIRES</span>
       </button>
     </div>
