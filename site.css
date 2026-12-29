@@ -220,6 +220,7 @@ footer .button-row{justify-content:center;margin-bottom:22px}
 
 /* INNER PAGES */
 a.button,a.navigation-button,a.logo,a.phone,a.floating-call{text-decoration:none}
+a.phone{width:fit-content}
 .page-hero{max-width:1180px;margin:auto;padding:140px 22px 60px}
 .page-hero h1{font-size:clamp(46px,7vw,84px)}
 .crumbs{margin:0 0 26px;color:var(--muted);font-size:14px}
